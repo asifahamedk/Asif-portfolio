@@ -7,13 +7,7 @@ function Projects() {
       tech: "Django • Python • SQLite • Bootstrap",
       github: "https://github.com/asifahamedk/SmartSchemes",
     },
-    {
-      title: "Uber Ride Analytics Dashboard",
-      description:
-        "An analytics dashboard built using Django and Python to analyze Uber ride trends, pricing patterns, and customer insights using data visualization.",
-      tech: "Django • Pandas • NumPy • JavaScript • Power BI",
-      github: "https://github.com/asifahamedk",
-    },
+    
     {
       title: "ReviewGuard – AI Fake Review Detection",
       description:
@@ -28,6 +22,13 @@ function Projects() {
       tech:"Python • Scikit-learn • Pandas • NumPy • Machine Learning",
       github:"https://github.com/asifahamedk/landslide-final-code",
 },
+{
+      title: "Uber Ride Analytics",
+      description:
+        "•	Built analytical visualizations using Matplotlib and Seaborn to uncover ride behaviour patterns and business insights, publishing the complete EDA project on GitHub.",
+      tech: "Django • Pandas • NumPy • Power BI • Colab",
+      github: "https://github.com/asifahamedk/Uber-Ride-Analytics",
+    },
 
 
   ];
