@@ -1,14 +1,13 @@
 function Projects() {
   const projects = [
     {
-      title: "Smart Beneficiary Mapping System",
+      title: "Smart Landslide Prediction and Monitoring System",
       description:
-        "A Django-based web application that helps identify eligible beneficiaries for government welfare schemes using demographic filtering and administrative dashboards.",
-      tech: "Django • Python • SQLite • Bootstrap",
-      github: "https://github.com/asifahamedk/SmartSchemes",
-    },
-    
-    {
+      "Developed a machine learning-based system to predict potential landslide occurrences using environmental parameters and historical data. The solution supports early risk assessment and disaster preparedness by identifying vulnerable regions and assisting decision-making processes.",
+      tech:"Python • Scikit-learn • Pandas • NumPy • Machine Learning",
+      github:"https://github.com/asifahamedk/landslide-final-code",
+},
+ {
       title: "ReviewGuard – AI Fake Review Detection",
       description:
         "A machine learning application that detects suspicious reviews using NLP techniques and predictive modeling.",
@@ -16,12 +15,15 @@ function Projects() {
       github: "https://github.com/asifahamedk/ReviewGuard-AI   ",
     },
     {
-      title: "Smart Landslide Prediction and Monitoring System",
+      title: "Smart Beneficiary Mapping System",
       description:
-      "Developed a machine learning-based system to predict potential landslide occurrences using environmental parameters and historical data. The solution supports early risk assessment and disaster preparedness by identifying vulnerable regions and assisting decision-making processes.",
-      tech:"Python • Scikit-learn • Pandas • NumPy • Machine Learning",
-      github:"https://github.com/asifahamedk/landslide-final-code",
-},
+        "A Django-based web application that helps identify eligible beneficiaries for government welfare schemes using demographic filtering and administrative dashboards.",
+      tech: "Django • Python • SQLite • Bootstrap",
+      github: "https://github.com/asifahamedk/SmartSchemes",
+    },
+    
+   
+    
 {
       title: "Uber Ride Analytics",
       description:

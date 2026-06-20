@@ -1,18 +1,23 @@
 function Skills() {
   const skills = [
-    "Python",
-    "Django",
-    "JavaScript",
-    "HTML",
-    "CSS",
-    "SQL",
-    "Pandas",
-    "NumPy",
-    "Power BI",
-    "Git",
-    "GitHub",
-    "Machine Learning",
-  ];
+  "Python",
+  "Django",
+  "JavaScript",
+  "HTML",
+  "CSS",
+  "React",
+  "SQL",
+  "Pandas",
+  "NumPy",
+  "Scikit-learn",
+  "Machine Learning",
+  "NLP",
+  "Git",
+  "GitHub",
+  "Power BI",
+  "Jupyter Notebook",
+  "Google Colab",
+];
 
   return (
     <section className="skills" id="skills">
